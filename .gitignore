@@ -1,0 +1,79 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Python编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 数据文件
+data/
+*.pkl
+*.csv
+*.xlsx
+*.json
+*.txt
+
+# 日志文件
+logs/
+*.log
+*.log.*
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Jupyter笔记本
+.ipynb_checkpoints/
+*.ipynb
+!*.ipynb
+
+# 环境变量和配置
+.env
+.env.local
+.env.*.local
+
+# 测试和覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# 构建输出
+dist/
+build/
+*.egg
+
+# 数据库文件
+*.db
+*.sqlite
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# 缓存文件
+.cache/
+*.cache
+
+# 文档生成
+docs/_build/
+.sphinx/
